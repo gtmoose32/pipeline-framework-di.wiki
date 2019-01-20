@@ -3,5 +3,7 @@ A cross-platform set of libraries supporting .NET 4.6 and `netstandard2.0`, Pipe
 ## Supported DI Containers
 
 ### Autofac
+Install via [NuGet](https://www.nuget.org/packages/PipelineFramework.Autofac/) first: `Install-Package PipelineFramework.Autofac`
 
 ### LightInject
+Install via [NuGet](https://www.nuget.org/packages/PipelineFramework.LightInject/) first: `Install-Package PipelineFramework.LightInject`
