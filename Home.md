@@ -1,3 +1,3 @@
-Welcome to the Pipeline Framework Dependency Injection wiki!
+A cross-platform set of libraries supporting .NET 4.6 and `netstandard2.0`, 
 
 Examples are coming soon...
