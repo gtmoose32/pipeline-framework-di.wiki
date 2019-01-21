@@ -4,4 +4,3 @@ A cross-platform set of libraries supporting .NET 4.6 and `netstandard2.0`, Pipe
 
 * [Autofac](https://github.com/gtmoose32/pipeline-framework-di/wiki/Autofac)
 * [LightInject](https://github.com/gtmoose32/pipeline-framework-di/wiki/LightInject- [![Build status](https://dev.azure.com/gtmoose/Mathis%20Home/_apis/build/status/Pipeline%20Framework/Pipeline%20Framework%20DI%20-%20CICD)](https://dev.azure.com/gtmoose/Mathis%20Home/_build/latest?definitionId=7)
-) 
